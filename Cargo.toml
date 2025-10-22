@@ -31,6 +31,7 @@ features = ["bevy_winit/x11"]
 [features]
 default = ["framepace_debug"]
 framepace_debug = []
+tracy = ["bevy/trace_tracy"]
 
 [dev-dependencies]
 bevy = { version = "0.17", default-features = false, features = [
@@ -52,3 +53,10 @@ required-features = ["default"]
 name = "minimal"
 path = "examples/minimal.rs"
 required-features = ["default"]
+
+[patch.crates-io]
+wgpu = { git = "https://github.com/cwfitzgerald/wgpu.git", rev = "dc39e94" }
+wgpu-core = { git = "https://github.com/cwfitzgerald/wgpu.git", rev = "dc39e94" }
+wgpu-hal = { git = "https://github.com/cwfitzgerald/wgpu.git", rev = "dc39e94" }
+wgpu-types = { git = "https://github.com/cwfitzgerald/wgpu.git", rev = "dc39e94" }
+naga = { git = "https://github.com/cwfitzgerald/wgpu.git", rev = "dc39e94" }
